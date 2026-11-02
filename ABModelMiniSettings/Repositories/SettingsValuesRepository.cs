@@ -6,11 +6,11 @@
 #endregion
 
 using AB.LinqData.Model;
-using AB.ModelMini.Settings.Entity;
+using AB.ModelMini.Settings.Entity.Models;
 
 namespace AB.ModelMini.Settings
 {
-    public class SettingsValuesRepository : GenericLinqDataRepository<set_settingsvalue, ABModelMiniSettings>
+    public class SettingsValuesRepository : GenericLinqDataRepository<set_settingsvalues, ABModelMiniSettings>
     {
         public SettingsValuesRepository() : base() { }
     }
