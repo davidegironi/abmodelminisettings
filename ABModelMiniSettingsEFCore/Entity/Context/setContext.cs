@@ -1,19 +1,19 @@
 using System;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata;
-using AB.ModelMini.Settings.Entity.Models;
+using AB.ModelMini.Settings.Model.Entity.Models;
 
 #nullable disable
 
-namespace AB.ModelMini.Settings.Entity.Context
+namespace AB.ModelMini.Settings.Model.Entity.Context
 {
-    public partial class abs_setEntitiesContext : DbContext
+    public partial class setContext : DbContext
     {
-        public abs_setEntitiesContext()
+        public setContext()
         {
         }
 
-        public abs_setEntitiesContext(DbContextOptions<abs_setEntitiesContext> options)
+        public setContext(DbContextOptions<setContext> options)
             : base(options)
         {
         }
@@ -27,7 +27,7 @@ namespace AB.ModelMini.Settings.Entity.Context
         {
             if (!optionsBuilder.IsConfigured)
             {
-                optionsBuilder.UseSqlServer(System.Configuration.ConfigurationManager.AppSettings["abs_setEntitiesConnectionString"]);
+                optionsBuilder.UseSqlServer(System.Configuration.ConfigurationManager.AppSettings["setConnectionString"]);
             }
         }
 

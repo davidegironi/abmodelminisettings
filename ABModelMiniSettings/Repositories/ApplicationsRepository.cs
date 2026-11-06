@@ -6,7 +6,11 @@
 #endregion
 
 using AB.LinqData.Model;
-using AB.ModelMini.Settings.Entity.Models;
+#if NETFRAMEWORK
+using AB.ModelMini.Settings.Model.Entity;
+#else
+using AB.ModelMini.Settings.Model.Entity.Models;
+#endif
 
 namespace AB.ModelMini.Settings
 {

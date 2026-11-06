@@ -3,7 +3,7 @@ using System.Collections.Generic;
 
 #nullable disable
 
-namespace AB.ModelMini.Settings.Entity.Models
+namespace AB.ModelMini.Settings.Model.Entity.Models
 {
     public partial class set_settings
     {

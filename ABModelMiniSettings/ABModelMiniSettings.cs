@@ -6,8 +6,12 @@
 #endregion
 
 using AB.LinqData.Model;
-using AB.ModelMini.Settings.Entity.Context;
 using System;
+#if NETFRAMEWORK
+using AB.ModelMini.Settings.Model.Entity;
+#else
+using AB.ModelMini.Settings.Model.Entity.Context;
+#endif
 
 namespace AB.ModelMini.Settings
 {
@@ -22,11 +26,10 @@ namespace AB.ModelMini.Settings
         /// <summary>
         /// Initialize the model
         /// </summary>
-        /// <param name="connectionString"></param>
-        public ABModelMiniSettings(string connectionString)
+        public ABModelMiniSettings()
         {
-            Type contextType = typeof(abs_setEntitiesContext);
-            object[] contextParameters = new object[] { connectionString };
+            Type contextType = typeof(setContext);
+            object[] contextParameters = new object[] { };
 
             Initialize(contextType, contextParameters);
         }

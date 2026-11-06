@@ -7,15 +7,15 @@ call config.update-dbmodel-secret.bat
 rem Configuration string
 set CONFIGSTRING=%CONFIGSTRINGSECRET%
 rem Project path
-set PROJECT=..\ABModelMiniSettings.csproj
+set PROJECT=..\ABModelMiniSettingsEFCore.csproj
 rem Set the database name
-set DATABASE=abs_setEntities
+set DATABASE=set
 rem Set the context name
 set CONTEXT=%DATABASE%Context
 rem Connectionstring name, as in appSettings App.Config section
 set CONNECTIONSTRINGNAME=%DATABASE%ConnectionString
 rem Additional scaffold parameters
-set SCAFFOLDPARAMS=--no-pluralize --use-database-names --framework netcoreapp3.1
+set SCAFFOLDPARAMS=--no-pluralize --use-database-names
 
 rem Context dir
 set CONTEXTDIR=Entity\Context
