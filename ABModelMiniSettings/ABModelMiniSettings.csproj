@@ -1,14 +1,14 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFrameworks>net472;netcoreapp3.1;net8.0</TargetFrameworks>
     <NoWarn>$(NoWarn);CS8981</NoWarn>
     <LangVersion>8.0</LangVersion>
     <RootNamespace>AB.ModelMini.Settings</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
-    <Version>1.1.32306.2</Version>
-    <AssemblyVersion>1.1.32306.2</AssemblyVersion>
-    <FileVersion>1.1.32306.2</FileVersion>
-    <PackageVersion>1.1.32306.2</PackageVersion>
+    <Version>1.1.32417.2</Version>
+    <AssemblyVersion>1.1.32417.2</AssemblyVersion>
+    <FileVersion>1.1.32417.2</FileVersion>
+    <PackageVersion>1.1.32417.2</PackageVersion>
     <AssemblyTitle>ABModelMiniSettings</AssemblyTitle>
     <Title>Mini Settings model</Title>
     <Product>Mini Settings model</Product>
@@ -51,7 +51,7 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="AvioBrain.LinqDataModel" Version="1.2.32305.1" />
+    <PackageReference Include="AvioBrain.LinqDataModel" Version="1.2.32417.1" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net472'">
     <PackageReference Include="EntityFramework" Version="6.5.2" />
@@ -70,13 +70,17 @@
     <None Include="..\ABModelMiniSettingsEFFramework\Model_set.tt" Link="Entity\Framework\Model_set.tt" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'netcoreapp3.1'">
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="6.0.0" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="5.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="5.0.0">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
     <Compile Include="..\ABModelMiniSettingsEFCore\Entity\**\*.cs" Link="Entity\Core\%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
-    <PackageReference Include="System.Configuration.ConfigurationManager" Version="8.0.0" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.32" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.0">
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
     <Compile Include="..\ABModelMiniSettingsEFCore\Entity\**\*.cs" Link="Entity\Core\%(RecursiveDir)%(Filename)%(Extension)" />
   </ItemGroup>
 </Project>

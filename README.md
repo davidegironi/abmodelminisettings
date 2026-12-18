@@ -1,7 +1,7 @@
 About
 ===
 
-**ABDataCacheSQL** is a library to implement a data cache helper over SQL.
+**ABModelMiniSettings** provides a lightweight LINQ data model for application settings and values.
 
 ## Development
 
