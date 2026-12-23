@@ -10,7 +10,7 @@ Legacy packages.config projects: ABModelMiniSettingsEFFramework.csproj. Only lis
 
 | Package | Version | Dependency type | Target framework(s) | Project(s) | NuGet license metadata | Review status |
 | --- | --- | --- | --- | --- | --- | --- |
-| AvioBrain.LinqDataModel | 1.2.32422.1 | Direct | net472, net8.0, netcoreapp3.1 | ABModelMiniSettings.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
+| AvioBrain.LinqDataModel | 1.2.32423.1 | Direct | net472, net8.0, netcoreapp3.1 | ABModelMiniSettings.csproj | Package license file: LICENSE | License file found in NuGet cache; not copied |
 | Azure.Core | 1.25.0 | Transitive | net8.0 | ABModelMiniSettings.csproj, ABModelMiniSettingsEFCore.csproj | MIT | NuGet expression; verify package terms |
 | Azure.Identity | 1.7.0 | Transitive | net8.0 | ABModelMiniSettings.csproj, ABModelMiniSettingsEFCore.csproj | MIT | NuGet expression; verify package terms |
 | EntityFramework | 6.2.0 | Direct (packages.config) | net472 | ABModelMiniSettingsEFFramework.csproj | http://go.microsoft.com/fwlink/?LinkID=262998 | URL only; manual review required |
